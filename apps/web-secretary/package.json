@@ -1,0 +1,11 @@
+{
+  "name": "@doctor-ya/web-secretary",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:e2e": "TODO (playwright)"
+  }
+}

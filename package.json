@@ -1,0 +1,11 @@
+{
+  "name": "doctor-ya",
+  "private": true,
+  "packageManager": "pnpm@9",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "build": "pnpm -r build"
+  }
+}

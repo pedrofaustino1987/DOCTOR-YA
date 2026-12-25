@@ -1,0 +1,27 @@
+# Node
+node_modules/
+dist/
+coverage/
+*.log
+
+# Env
+.env
+.env.local
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins*
+build/
+*.g.dart
+*.freezed.dart
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+tfplan
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/

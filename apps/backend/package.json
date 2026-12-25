@@ -1,0 +1,11 @@
+{
+  "name": "@doctor-ya/backend",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "TODO (nest start --watch)",
+    "build": "TODO (nest build)",
+    "test": "TODO (jest)",
+    "lint": "TODO (eslint)"
+  }
+}

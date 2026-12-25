@@ -1,0 +1,7 @@
+# DOCTOR YA - SFU LiveKit (config local Fase 0; produccion en ECS, ADR 0004)
+port: 7880
+rtc:
+  udp_port: 7882
+  # TODO(fase-1): TURN (puertos TCP) y limites por sala en produccion
+keys:
+  devkey: secret

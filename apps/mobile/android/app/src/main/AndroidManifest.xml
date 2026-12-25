@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DOCTOR YA - manifiesto Android (esqueleto Fase 0) -->
+<!-- Responsabilidad: USE_FULL_SCREEN_INTENT + canal MAX_IMPORTANCE con sonido propio de urgencias -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Notificacion critica: pantalla completa ante incidentes del motor R1 -->
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- TODO(fase-1): canal de notificacion MAX_IMPORTANCE + sonido propio (res/raw/) -->
+</manifest>

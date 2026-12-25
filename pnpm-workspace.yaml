@@ -1,0 +1,5 @@
+# Workspaces TypeScript del monorepo (la app Flutter no entra: toolchain propia)
+packages:
+  - "apps/backend"
+  - "apps/web-secretary"
+  - "packages/*"

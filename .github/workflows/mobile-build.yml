@@ -1,0 +1,14 @@
+# Build Flutter por flavor (dev | staging | prod) + distribucion interna
+name: Mobile build
+on:
+  workflow_dispatch: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: { flavor: [dev, staging, prod] }
+    steps:
+      - uses: actions/checkout@v4
+      # TODO(fase-0): setup Flutter + flutter build apk --flavor ${{ matrix.flavor }}
+      # TODO(fase-0): distribucion interna (Firebase App Distribution / TestFlight para iOS)

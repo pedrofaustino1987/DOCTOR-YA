@@ -1,0 +1,10 @@
+# DOCTOR YA - contrato REST (esqueleto Fase 0)
+# TODO(fase-1): generado desde los controllers (Swagger) - POST /incidents, /triage, /accept, /cancel, etc.
+openapi: 3.0.3
+info:
+  title: DOCTOR YA API
+  version: 0.1.0
+servers:
+  - url: https://api.dev.doctorya.ar
+    description: dev (sa-east-1)
+paths: {}

@@ -1,0 +1,17 @@
+# Deploy dev: terraform plan/apply + push de imagenes a ECR (sa-east-1)
+name: Deploy dev
+on:
+  workflow_dispatch: {}
+
+jobs:
+  terraform:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # TODO(fase-1): OIDC de AWS (sa-east-1) + terraform init/plan/apply en infra/terraform/envs/dev
+
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # TODO(fase-1): build + push de backend/web a ECR sa-east-1 y despliegue en ECS Fargate

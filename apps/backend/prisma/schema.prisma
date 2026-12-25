@@ -1,0 +1,29 @@
+// DOCTOR YA - modelo de datos (esqueleto Fase 0)
+// Modelos previstos: users, consultorios, professionals, incidents, appointments,
+//   medical_records, consents, audit_log, coverages (ver docs/estructura-monorepo.md)
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+/// Identidad y RBAC: paciente | medico | secretaria | admin
+/// TODO(fase-1): campos completos (rol, estado, vinculo paciente-dependiente)
+model User {
+  id String @id @default(uuid())
+}
+
+/// Incidentes del motor de urgencias con timeline de escalado R1-R6
+/// TODO(fase-1): motivo, GPS, ficha basica, estados, aceptacion, derivacion 107/SAME
+model Incident {
+  id String @id @default(uuid())
+}
+
+/// Auditoria append-only de accesos a historias clinicas (Ley 25.326)
+/// TODO(fase-1): actor, paciente, proposito, timestamp - sin UPDATE ni DELETE
+model AuditLog {
+  id String @id @default(uuid())
+}

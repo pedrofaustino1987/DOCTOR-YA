@@ -1,0 +1,25 @@
+# CI del monorepo - filtrado por rutas (backend / web / packages y mobile por separado)
+name: CI
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+
+jobs:
+  backend-web:
+    # Lint + test + build de apps/backend, apps/web-secretary y packages/*
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with: { version: 9 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      # TODO(fase-0): pnpm install --frozen-lockfile && pnpm -r lint && pnpm -r test && pnpm -r build
+
+  mobile:
+    # Flutter analyze + test (apps/mobile/**)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # TODO(fase-0): setup Flutter 3.x + flutter analyze && flutter test
